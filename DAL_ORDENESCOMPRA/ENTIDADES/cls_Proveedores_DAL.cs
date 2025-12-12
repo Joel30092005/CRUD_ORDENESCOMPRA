@@ -1,0 +1,40 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Data;
+namespace DAL_ORDENESCOMPRA.ENTIDADES
+{
+    public class cls_Proveedores_DAL
+    {
+        #region Variables Privadas
+        private int _iIdProveedor;
+        private string _sValorScalar, _sAXN, _sMSJError;
+        private DataTable _dtDatos, _dtParametros;
+        private int _iIdUsuarioGlobal;
+        private string _sProveedor;//agregados//
+        private string _sEstado;//agregados//
+        private string _sTelefono;//agregados//
+        private string _sDireccion;//agregados//
+        private string _sCorreo; // agregados
+        private string _sPais; // agregados
+        #endregion
+
+        #region Variables Públicas o Constructores
+        public int iIdProveedor { get => _iIdProveedor; set => _iIdProveedor = value; }//agregado//
+        public int iIdUsuarioGlobal { get => _iIdUsuarioGlobal; set => _iIdUsuarioGlobal = value; }
+        public string sProveedor { get => _sProveedor; set => _sProveedor = value; }
+        public string sEstado { get => _sEstado; set => _sEstado = value; }
+        public string sTelefono { get => _sTelefono; set => _sTelefono = value; }
+        public string sValorScalar { get => _sValorScalar; set => _sValorScalar = value; }
+        public string sAXN { get => _sAXN; set => _sAXN = value; }
+        public string sMSJError { get => _sMSJError; set => _sMSJError = value; }
+        public DataTable dtDatos { get => _dtDatos; set => _dtDatos = value; }
+        public DataTable dtParametros { get => _dtParametros; set => _dtParametros = value; }
+        public string sDireccion { get => _sDireccion; set => _sDireccion = value; }
+        public string sCorreo { get => _sCorreo; set => _sCorreo = value; }//agregados//
+        public string sPais { get => _sPais; set => _sPais = value; }//agregados//
+        #endregion
+    }
+}
